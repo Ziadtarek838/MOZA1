@@ -1,0 +1,62 @@
+body{
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg,#e3f2fd,#ffffff);
+}
+
+/* Hero */
+.hero{
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url("imag.webp") center/contain no-repeat;
+}
+
+/* Title */
+.main-title{
+    color: #0d6efd;
+    position: relative;
+}
+.main-title::after{
+    content: "";
+    width: 100px;
+    height: 4px;
+    background: #0d6efd;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* Cards */
+.product-card{
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .4s;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+.product-card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+.product-card img{
+    height: 220px;
+    object-fit: contain;
+    padding: 20px;
+    background: #f1faff;
+}
+
+.card-title{
+    font-weight: 900;
+    color: #0d6efd;
+}
+
+del{
+    color: red;
+    margin-right: 10px;
+}
+
+/* Footer */
+.footer{
+    background: linear-gradient(90deg,#00e676,#00c853);
+    color: white;
+    padding: 20px;
+    font-weight: bold;
+}
